@@ -30,10 +30,8 @@ participants = [
     {'id': 8, 'name': 'Jasia'},
     {'id': 9, 'name': 'Gosia'},
     {'id': 10, 'name': 'Danuta'},
-    {'id': 11, 'name': 'Jarek'},
-    {'id': 12, 'name': 'Lidia'},
-    {'id': 13, 'name': 'Bartek'},
-    {'id': 14, 'name': 'Monika'}
+    {'id': 11, 'name': 'Bartek'},
+    {'id': 12, 'name': 'Monika'}
 ]
 
 # ---------------- Dane administratora ----------------
