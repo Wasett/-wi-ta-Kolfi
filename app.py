@@ -26,12 +26,15 @@ participants = [
     {'id': 4, 'name': 'Sylwia'},
     {'id': 5, 'name': 'Martyna'},
     {'id': 6, 'name': 'Agnieszka'},
-    {'id': 7, 'name': 'Mariusz'},
+    {'id': 7, 'name': 'Mariusz Eliasz'},
     {'id': 8, 'name': 'Jasia'},
     {'id': 9, 'name': 'Gosia'},
     {'id': 10, 'name': 'Danuta'},
     {'id': 11, 'name': 'Bartek'},
-    {'id': 12, 'name': 'Monika'}
+    {'id': 12, 'name': 'Monika'},
+    {'id': 13, 'name': 'Mariusz Fijałkowski'},
+    {'id': 14, 'name': 'Dagmara'},
+    
 ]
 
 # ---------------- Dane administratora ----------------
