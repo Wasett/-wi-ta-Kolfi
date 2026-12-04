@@ -1,19 +1,31 @@
-<!DOCTYPE html> 
+
+<!DOCTYPE html>
 <html lang="pl">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>KOLFI LOSOWANIE PREZENTÓW 2026🎁</title>
     <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
     <style>
         body {
-            color: black; /* cała czcionka na czarno */
-            font-family: Arial, sans‑serif;
+            color: black;
+            font-family: Arial, sans-serif;
         }
+
         h1 {
-    font-size: 22px;
-            }
-        /* 🔹 Usunięcie kropek (punktorów) z listy */
+            font-size: 22px;
+            margin-bottom: 5px;
+        }
+
+        #draw-panel {
+            width: 85%;
+            max-width: 400px;
+            margin: 0 auto;
+            padding: 10px;
+            box-sizing: border-box;
+        }
+
         ul {
             list-style-type: none;
             padding-left: 0;
@@ -21,10 +33,10 @@
         }
     </style>
 </head>
+
 <body>
     <h1>KOLFI LOSOWANIE PREZENTÓW 2026🎁</h1>
 
-    <!-- Wyświetlanie komunikatów flash -->
     {% with messages = get_flashed_messages() %}
       {% if messages %}
         <ul class="flashes">
@@ -35,23 +47,24 @@
       {% endif %}
     {% endwith %}
 
-    <!-- Panel losowania -->
     <div id="draw-panel">
         <form method="POST" action="{{ url_for('draw') }}">
             <label for="participant" style="color: #fff;">Wybierz swoje imię:</label>
+
             <select id="participant" name="participant_id" required>
                 <option value="">-- Wybierz --</option>
                 {% for p in participants %}
                     <option value="{{ p.id }}">{{ p.name }}</option>
                 {% endfor %}
             </select>
+
             <br>
-            <button type="submit">Losuj 🎁</button>  <!-- zmienione emoji na prezent -->
+            <button type="submit">Losuj 🎁 🎁</button>
         </form>
     </div>
 
-    <!-- Lista uczestników -->
     <h2>Uczestnicy</h2>
+
     <ul>
         {% for p in participants %}
             <li>
@@ -65,10 +78,8 @@
 
     <h3>Prezenty do 50 zł🎁</h3>
 
-    <!-- Ikonka logowania admina -->
     <a href="{{ url_for('admin_login') }}" id="admin-login-btn" title="Zaloguj jako administrator">🎅</a>
 
-    <!-- Efekt śniegu -->
     <div id="snow-container"></div>
     <script src="{{ url_for('static', filename='snow.js') }}"></script>
 </body>
