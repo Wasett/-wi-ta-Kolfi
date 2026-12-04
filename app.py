@@ -26,7 +26,7 @@ participants = [
     {'id': 4, 'name': 'Sylwia'},
     {'id': 5, 'name': 'Martyna'},
     {'id': 6, 'name': 'Agnieszka'},
-    {'id': 7, 'name': 'Mariusz Eliasz'},
+    {'id': 7, 'name': 'Mariusz Eljasz'},
     {'id': 8, 'name': 'Jasia'},
     {'id': 9, 'name': 'Gosia'},
     {'id': 10, 'name': 'Danuta'},
